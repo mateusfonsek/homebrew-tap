@@ -1,6 +1,6 @@
 cask "finoinc" do
-  version "0.21.2"
-  sha256 "7f1c918f59ca64a4bc716eaf2aa786e0e096ef7bc2b0445c5ad6da31d10366dc"
+  version "0.21.3"
+  sha256 "4c5f0ccd4c532bc7013633cf49eb1fcd30f9ceb89be318b7d2b1879b6c47b1d2"
 
   url "https://github.com/MateusFonseK/finoinc/releases/download/v#{version}/Finoinc_universal.dmg"
   name "Finoinc"
